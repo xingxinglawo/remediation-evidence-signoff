@@ -1,0 +1,27 @@
+{
+  "attachment": "工单 DEMO-784：修复后复验通过，确认只读账号无法修改设置。",
+  "as_of": "2026-11-30T09:00:00+08:00",
+  "expected_ticket": "DEMO-784",
+  "expected_release": "36122500b9bc0ef3447f1f06f6fdefa6724f3981f3e5a226d34307c39f6ff0cc",
+  "submission": {
+    "key_id": "demo-assessor",
+    "body": {
+      "ticket": "DEMO-784",
+      "release": "36122500b9bc0ef3447f1f06f6fdefa6724f3981f3e5a226d34307c39f6ff0cc",
+      "attachment_sha256": "8a34c71be91a3d43bc7abae2b11d8dcb37a7336bd143c6b2df930a6edb84eda7",
+      "signed_at": "2026-11-30T08:10:00+08:00"
+    },
+    "signature": "n87yO7omqsXhfQulB4eo29+Veay6DJxMq23oQuzhfKrF47hH3HPghWJoahgXEvztig0N30f9ULZvlCriqc6/Cw=="
+  },
+  "review": {
+    "key_id": "demo-reviewer",
+    "body": {
+      "ticket": "DEMO-784",
+      "release": "36122500b9bc0ef3447f1f06f6fdefa6724f3981f3e5a226d34307c39f6ff0cc",
+      "outcome": "fixed",
+      "submission_sha256": "2bc6911520187f2181fd995083aaab05f417cf91ac2bbee5da903aea81122147",
+      "signed_at": "2026-11-30T08:35:00+08:00"
+    },
+    "signature": "hhEpDSu3oxPqXZH9+kqPNBPgOksBjVF75OH/BCwUnjGo3QY8H7kpt6sy2eXyf0EVxDwk7UEH6DJogwhGN6FCCg=="
+  }
+}

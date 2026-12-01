@@ -1,0 +1,15 @@
+{
+  "demo-assessor": {
+    "role": "assessor",
+    "public_key": "lrSwoRuNrpgEjJgx3cpXhtZDXgupeFyakcwi433VyeQ=",
+    "valid_from": "2026-11-25T08:00:00+08:00",
+    "valid_to": "2026-12-10T08:00:00+08:00"
+  },
+  "demo-reviewer": {
+    "role": "reviewer",
+    "public_key": "sZVEO7y4hSK8eLNonkEltW6Op1HpVxIsofE38IkXQww=",
+    "valid_from": "2026-11-25T08:00:00+08:00",
+    "valid_to": "2026-12-10T08:00:00+08:00",
+    "revoked_at": "2026-12-01T09:00:00+08:00"
+  }
+}
